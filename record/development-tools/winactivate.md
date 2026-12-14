@@ -2,7 +2,7 @@
 title: WindowsOfficeActivate
 description: windows 激活
 published: true
-date: 2026-03-24T07:46:50.872Z
+date: 2026-12-14T08:46:53.850Z
 tags: win
 editor: markdown
 dateCreated: 2024-02-19T06:01:01.516Z
@@ -127,3 +127,4 @@ cscript ospp.vbs /inpkey:PD3PC-RHNGV-FXJ29-8JK7D-RJRJK
 cscript ospp.vbs /sethst:vps.cxlljj.top
 cscript ospp.vbs /act
 ```
+这个流程后发现oneNote 2016 也激活了，安装可以用Office Tool 来安装
