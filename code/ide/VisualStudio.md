@@ -2,7 +2,7 @@
 title: Msvc
 description: A quick summary of Msvc
 published: true
-date: 2026-05-26T03:12:24.902Z
+date: 2026-12-16T08:48:48.371Z
 tags: 
 editor: markdown
 dateCreated: 2024-02-08T11:02:04.064Z
@@ -10,9 +10,16 @@ dateCreated: 2024-02-08T11:02:04.064Z
 
 # VS 相关
 ## 插件推荐
-- [注释工具doxygen](https://marketplace.visualstudio.com/items?itemName=FinnGegenmantel.doxygenComments)
-
 双击或使用vs bin目录下的 VSIXInstaller.exe 安装下载好的插件文件
+
+## MCP 给智能体的接口
+[VsDebugMcp](https://marketplace.visualstudio.com/items?itemName=wuxinmao.DebugMcp) 或者 [2019](https://marketplace.visualstudio.com/items?itemName=wuxinmao.VsDebugMcp-2019) 版
+
+claude cmd 添加方法
+```
+claude mcp add --transport http --scope user vs-debug-mcp http://127.0.0.1:43260
+claude mcp list
+```
 
 ## 使用 **Microsoft Visual Studio 2017 Installer Projects** 打包时卡在正在准备安装这一步
 
